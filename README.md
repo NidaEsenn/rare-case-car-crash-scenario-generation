@@ -303,29 +303,10 @@ python scripts/evaluate.py \
 
 ---
 
-## Citation
 
-If you use CrashGen in your research, please cite:
-
-```bibtex
-@misc{crashgen2025,
-  author       = {Nida, [Last Name]},
-  title        = {CrashGen: Synthetic Crash Video Generation for Autonomous Vehicle Data Augmentation},
-  year         = {2025},
-  howpublished = {\url{https://github.com/<your-username>/CrashGen}},
-  note         = {MS Research Project, Northeastern University}
-}
-```
 
 ---
 
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
-
-> **Note:** Base models (SDXL, SVD-XT) are subject to their respective licenses from Stability AI. This repository contains only fine-tuning code and does not redistribute base model weights.
-
----
 
 <p align="center">
   Built for autonomous vehicle safety research · Northeastern University · Silicon Valley Campus
