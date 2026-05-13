@@ -4,7 +4,6 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch)](https://pytorch.org)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Research%20%2F%20In%20Progress-orange)]()
 
 CrashGen is a research project for generating **photorealistic synthetic crash videos** using Stable Diffusion XL (SDXL) and Stable Video Diffusion (SVD-XT), fine-tuned with LoRA adapters on real-world crash footage. The goal is to augment autonomous vehicle (AV) training datasets with rare, high-risk edge cases that are difficult and dangerous to collect in the real world.
