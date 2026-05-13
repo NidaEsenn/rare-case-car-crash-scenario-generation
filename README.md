@@ -1,4 +1,4 @@
-# 🚗💥 CrashGen
+# CrashGen
 
 > **Synthetic Crash Video Generation for Autonomous Vehicle Data Augmentation**
 
